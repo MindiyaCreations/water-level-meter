@@ -1,0 +1,14 @@
+# OS / editor
+.DS_Store
+._*
+Thumbs.db
+*~
+*.tmp
+~$*
+.~lock.*#
+
+# EAGLE backups
+*.b#*
+*.s#*
+*.l#*
+__Previews/
