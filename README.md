@@ -1,8 +1,8 @@
 # 🌊 Novel Method to Measure Fluid Levels
 
-> A fluid-level sensor that measures **buoyancy with a load cell** instead of touching the liquid — rugged, low-cost, and safe in corrosive, flammable or dirty environments where ultrasonic, pressure and capacitive sensors struggle. It grew into a **self-powered IoT weather + water-level station** that logged live data to the cloud. **🥇 Junior Inventor of the Year 2019.**
+> A fluid-level sensor that measures **buoyancy with a load cell** instead of touching the liquid — rugged, low-cost, and safe in corrosive, flammable or dirty environments where ultrasonic, pressure and capacitive sensors struggle. It grew into a **self-powered IoT weather + water-level station** that logged live data to the cloud. **🥉 3rd Place — Junior Inventor of the Year (IESL) 2019** and **3rd Place — Sahasak Nimavum (Sri Lanka Inventors Commission) 2019.**
 
-![Award](https://img.shields.io/badge/🥇_Junior_Inventor_of_the_Year-2019-gold) ![School](https://img.shields.io/badge/Royal_College-Colombo-002147)
+![Award](https://img.shields.io/badge/🥉_3rd_Place-Junior_Inventor_of_the_Year_(IESL)_2019-CD7F32) ![Award](https://img.shields.io/badge/🥉_3rd_Place-Sahasak_Nimavum_2019-CD7F32) ![School](https://img.shields.io/badge/Royal_College-Colombo-002147)
 
 ![Load cell](https://img.shields.io/badge/Load_Cell_+_HX711_24--bit_ADC-blue) ![Buoyancy](https://img.shields.io/badge/Buoyancy_Sensing-blue) ![Arduino](https://img.shields.io/badge/Arduino-blue?logo=arduino&logoColor=white) ![GSM](https://img.shields.io/badge/GSM%2FGPRS-blue) ![ThingSpeak](https://img.shields.io/badge/ThingSpeak_IoT-blue) ![EAGLE](https://img.shields.io/badge/PCB_in_EAGLE-blue)
 
@@ -75,7 +75,8 @@ The station then ran in the field and logged real readings to ThingSpeak; a samp
 
 ## 🏆 Recognition
 
-- 🥇 **Junior Inventor of the Year 2019.**
+- 🥉 **3rd Place — Junior Inventor of the Year 2019**, organized by the **Institution of Engineers, Sri Lanka (IESL)**.
+- 🥉 **3rd Place — Sahasak Nimavum 2019**, organized by the **Sri Lanka Inventors Commission**.
 - Developed at **Royal College, Colombo**.
 
 ## What I learned
